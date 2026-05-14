@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>CMA Control Room</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:black;
+color:white;
+padding:20px;
+}
+
+/* HEADER */
+
+.header{
+text-align:center;
+padding:30px;
+font-size:35px;
+font-weight:bold;
+color:#00ccff;
+text-shadow:0 0 20px #00ccff;
+}
+
+/* DASHBOARD */
+
+.dashboard{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:20px;
+margin-top:30px;
+}
+
+/* CARDS */
+
+.card{
+
+background:#07111f;
+
+padding:30px;
+
+border-radius:20px;
+
+border:1px solid #00ccff55;
+
+box-shadow:0 0 20px #00ccff22;
+
+transition:0.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 30px #00ccff;
+
+}
+
+.card h2{
+
+color:#00ccff;
+
+margin-bottom:15px;
+
+}
+
+/* BUTTON */
+
+.btn{
+
+display:inline-block;
+
+margin-top:15px;
+
+padding:12px 20px;
+
+background:#00ccff;
+
+color:black;
+
+text-decoration:none;
+
+font-weight:bold;
+
+border-radius:10px;
+
+}
+
+/* FOOTER */
+
+.footer{
+
+margin-top:50px;
+
+text-align:center;
+
+color:#888;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+CMA CONTROL ROOM
+</div>
+
+<div class="dashboard">
+
+<div class="card">
+
+<h2>Upload Photos</h2>
+
+<p>
+Add new gallery images
+for CMA Official.
+</p>
+
+<a href="#" class="btn">
+UPLOAD
+</a>
+
+</div>
+
+<div class="card">
+
+<h2>Upload Videos</h2>
+
+<p>
+Manage YouTube videos
+and cinematic content.
+</p>
+
+<a href="#" class="btn">
+ADD VIDEO
+</a>
+
+</div>
+
+<div class="card">
+
+<h2>Projects</h2>
+
+<p>
+Manage portfolio projects
+and app showcases.
+</p>
+
+<a href="#" class="btn">
+MANAGE
+</a>
+
+</div>
+
+<div class="card">
+
+<h2>Website Control</h2>
+
+<p>
+Edit homepage, sections,
+services and links.
+</p>
+
+<a href="#" class="btn">
+CONTROL
+</a>
+
+</div>
+
+</div>
+
+<div class="footer">
+CMA Official Admin Panel © 2026
+</div>
+
+<script type="module">
+
+import { initializeApp }
+from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+
+const firebaseConfig = {
+
+apiKey: "AIzaSyDoSYGxW8ifz-jFRDn-ERbtmoXuzm8mb4o",
+
+authDomain: "cmaofficil.firebaseapp.com",
+
+projectId: "cmaofficil",
+
+storageBucket: "cmaofficil.firebasestorage.app",
+
+messagingSenderId: "271654601531",
+
+appId: "1:271654601531:web:4cfc2326824a44c0d9ed1e"
+
+};
+
+const app = initializeApp(firebaseConfig);
+
+console.log("Firebase Connected");
+
+</script> 
+</body>
+</html>
